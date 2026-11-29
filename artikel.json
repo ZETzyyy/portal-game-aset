@@ -1,5 +1,57 @@
 [
  {
+  "berkas_html": "20261130-john-romero-ingin-quake-mendapatkan-perhatian-seperti-doom.html",
+  "situs": "PC Gamer",
+  "tanggal": "30/11/2026",
+  "artikel": {
+   "judul": "John Romero Ingin Quake Mendapatkan Perhatian Seperti Doom",
+   "label": "RUMOR",
+   "poin": [
+    "John Romero kagum dengan pekerjaan id Software pada Doom",
+    "Ia menilai Quake adalah kekayaan intelektual yang sangat bagus",
+    "Quake dianggap tidak boleh dibuang begitu saja"
+   ],
+   "bagian": [
+    {
+     "judul": "Pandangan John Romero",
+     "teks": "John Romero merasa sangat senang dengan apa yang sedang dilakukan oleh id Software terhadap permainan Doom saat ini"
+    },
+    {
+     "judul": "Harapan untuk Quake",
+     "teks": "Ia juga ingin melihat waralaba Quake mendapatkan perhatian serupa karena dinilai sebagai karya yang sangat bagus dan tidak boleh diabaikan begitu saja"
+    },
+    {
+     "judul": "Waralaba Legendaris",
+     "teks": "Pernyataan ini menyoroti pentingnya menjaga keberlanjutan waralaba permainan klasik yang pernah sukses di masa lalu"
+    }
+   ],
+   "glosarium": [
+    [
+     "Doom",
+     "Permainan tembak-menembak orang pertama legendaris yang dikembangkan oleh id Software"
+    ],
+    [
+     "Quake",
+     "Permainan tembak-menembak orang pertama terkenal ciptaan id Software"
+    ]
+   ],
+   "asing_tersisa": [
+    "kagum",
+    "dengan",
+    "pekerjaan",
+    "pada",
+    "menilai",
+    "adalah",
+    "kekayaan",
+    "intelektual"
+   ],
+   "judul_asli": "John Romero is thrilled by what id Software is currently doing with Doom, but he'd like to see Quake get some love too: 'That's a really good IP. You don't want to throw it away.'"
+  },
+  "gambar": [
+   "01_cover.jpg"
+  ]
+ },
+ {
   "berkas_html": "20261130-trik-pengaturan-ps5-atasi-penurunan-grafis-gta-6.html",
   "situs": "Dexerto",
   "tanggal": "30/11/2026",
