@@ -1,5 +1,57 @@
 [
  {
+  "berkas_html": "20261130-server-runescape-tumbang-akibat-peretasan.html",
+  "situs": "Dexerto",
+  "tanggal": "30/11/2026",
+  "artikel": {
+   "judul": "Server RuneScape Tumbang akibat Peretasan",
+   "label": "UPDATE",
+   "poin": [
+    "Pelanggaran keamanan memaksa server masuk dimatikan sementara",
+    "Jagex menyelidiki potensi kompensasi untuk para pemain",
+    "Data pembayaran dan informasi permainan dipastikan aman"
+   ],
+   "bagian": [
+    {
+     "judul": "Gangguan Layanan",
+     "teks": "RuneScape dan Old School RuneScape mengalami kendala peladen masuk akibat akses tidak sah ke dalam sistem"
+    },
+    {
+     "judul": "Investigasi Sistem",
+     "teks": "Pengembang berhasil menstabilkan sistem internal dan menyelidiki data yang berpotensi diretas"
+    },
+    {
+     "judul": "Tindakan Keamanan",
+     "teks": "Seluruh token autentikasi disetel ulang dan pemain disarankan untuk segera mengubah sandi akun"
+    }
+   ],
+   "glosarium": [
+    [
+     "MMORPG",
+     "Permainan peran daring multipemain masif yang dimainkan banyak orang sekaligus"
+    ],
+    [
+     "authenticator",
+     "Perangkat atau aplikasi keamanan tambahan untuk verifikasi masuk akun"
+    ]
+   ],
+   "asing_tersisa": [
+    "akibat",
+    "keamanan",
+    "memaksa",
+    "masuk",
+    "dimatikan",
+    "sementara",
+    "menyelidiki",
+    "potensi"
+   ],
+   "judul_asli": "RuneScape hack shuts down logins as Jagex weighs player compensation"
+  },
+  "gambar": [
+   "01_cover.jpg"
+  ]
+ },
+ {
   "berkas_html": "20261130-promo.html",
   "situs": "TOKOZET",
   "tanggal": "",
