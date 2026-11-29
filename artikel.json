@@ -1,5 +1,61 @@
 [
  {
+  "berkas_html": "20261130-pencuri-kacamata-pintar-rekam-wajah-sendiri-di-tok.html",
+  "situs": "Dexerto",
+  "tanggal": "30/11/2026",
+  "artikel": {
+   "judul": "Pencuri Kacamata Pintar Rekam Wajah Sendiri di Toko",
+   "label": "RILIS",
+   "poin": [
+    "Pencuri di Kanada menukar kacamata pintar asli di toko",
+    "Rekaman video wajah pelaku tersimpan otomatis di perangkat",
+    "Polisi menggunakan rekaman tersebut untuk mengidentifikasi pelaku"
+   ],
+   "bagian": [
+    {
+     "judul": "Kronologi Pencurian",
+     "teks": "Seorang pria masuk ke toko kacamata di Cookstown, Ontario, pada 11 November lalu dan meminta mencoba kacamata pintar. Pelaku menukar kacamata asli dengan barang tiruan yang dibawanya"
+    },
+    {
+     "judul": "Bukti Rekaman Otomatis",
+     "teks": "Pegawai toko menemukan rekaman wajah pelaku di perangkat yang terhubung setelah melihat kacamata tersebut ditukar. Pelaku tanpa sengaja merekam dirinya sendiri saat melihat ke cermin"
+    },
+    {
+     "judul": "Penanganan Kepolisian",
+     "teks": "Pihak Kepolisian South Simcoe menerima rekaman tersebut untuk membantu penyelidikan dan mengidentifikasi tersangka yang melarikan diri"
+    }
+   ],
+   "glosarium": [
+    [
+     "smart glasses",
+     "Kacamata pintar yang dilengkapi teknologi komputer dan kamera"
+    ],
+    [
+     "AI",
+     "Kecerdasan buatan yang ditanamkan pada perangkat teknologi"
+    ],
+    [
+     "Game",
+     "Istilah sehari-hari untuk gim, dipakai di nama judul."
+    ]
+   ],
+   "asing_tersisa": [
+    "menukar",
+    "kacamata",
+    "pintar",
+    "asli",
+    "toko",
+    "video",
+    "wajah",
+    "pelaku"
+   ],
+   "judul_asli": "Ray-Ban Meta theft suspect accidentally films himself in store mirror"
+  },
+  "gambar": [
+   "01_cover.png"
+  ]
+ },
+ {
   "berkas_html": "20261130-proses-pembuatan-grand-theft-auto-6-terkendala-ber.html",
   "situs": "PC Gamer",
   "tanggal": "30/11/2026",
