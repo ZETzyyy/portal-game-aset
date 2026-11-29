@@ -1,5 +1,53 @@
 [
  {
+  "berkas_html": "20261130-insinyur-buat-gim-grand-theft-auto-berlatar-kota-boston.html",
+  "situs": "Dexerto",
+  "tanggal": "30/11/2026",
+  "artikel": {
+   "judul": "Insinyur Buat Gim Grand Theft Auto Berlatar Kota Boston",
+   "label": "RILIS",
+   "poin": [
+    "Pengembang membuat gim buatan sendiri berlatar Boston",
+    "Proyek ini memakai kecerdasan buatan dan data peta",
+    "Pemain dapat mencuri kapal dan mengunjungi kedai kopi"
+   ],
+   "bagian": [
+    {
+     "judul": "Pembuatan Gim Buatan Penggemar",
+     "teks": "Seorang insinyur perangkat lunak menciptakan versi permainan Grand Theft Auto sendiri yang mengambil latar di kota Boston menggunakan data peta dunia nyata"
+    },
+    {
+     "judul": "Pemanfaatan Teknologi Kecerdasan Buatan",
+     "teks": "Pengembang menggunakan agen pengodean kecerdasan buatan serta data geografis publik untuk mereka ulang jalan, taman, jalur air, dan bangunan kota"
+    },
+    {
+     "judul": "Fitur Unik dalam Permainan",
+     "teks": "Permainan ini memuat markah tanah terkenal seperti Fenway Park serta fitur unik termasuk interaksi dengan ikon lokal dan cuaca langsung"
+    }
+   ],
+   "glosarium": [
+    [
+     "kecerdasan buatan",
+     "Simulasi dari kecerdasan manusia yang dimodelkan di dalam mesin agar bisa berpikir seperti manusia"
+    ]
+   ],
+   "asing_tersisa": [
+    "membuat",
+    "berlatar",
+    "memakai",
+    "peta",
+    "dapat",
+    "mencuri",
+    "mengunjungi",
+    "kedai"
+   ],
+   "judul_asli": "Boston man makes his own GTA where you can steal Duck Boats and grab Dunkin’"
+  },
+  "gambar": [
+   "01_cover.jpg"
+  ]
+ },
+ {
   "berkas_html": "20261130-cara-menemukan-benefactor-gilded-dubsta-emas-di-permainan-gt.html",
   "situs": "Insider Gaming",
   "tanggal": "30/11/2026",
