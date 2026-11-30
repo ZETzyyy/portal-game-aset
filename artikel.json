@@ -1,5 +1,61 @@
 [
  {
+  "berkas_html": "20261130-alasan-mobil-di-gta-6-tidak-menggunakan-lisensi-resmi-asli.html",
+  "situs": "Duniaku",
+  "tanggal": "30/11/2026",
+  "artikel": {
+   "judul": "Alasan Mobil di GTA 6 Tidak Menggunakan Lisensi Resmi Asli",
+   "label": "RUMOR",
+   "poin": [
+    "Rockstar menekan biaya produksi untuk ratusan kendaraan dalam game",
+    "Keputusan tanpa lisensi asli demi menjaga kebebasan kreatif pengembang",
+    "Pemain bebas mencuri dan memodifikasi mobil tanpa aturan merek asli"
+   ],
+   "bagian": [
+    {
+     "judul": "Alasan Tanpa Lisensi",
+     "teks": "Pengembang tidak memakai lisensi asli demi menekan biaya untuk ratusan kendaraan dan menjaga kebebasan kreatif"
+    },
+    {
+     "judul": "Dampak bagi Permainan",
+     "teks": "Merek asli biasanya melarang mobil mereka dipakai untuk kejahatan atau hancur, yang dapat membatasi kebebasan pemain"
+    },
+    {
+     "judul": "Desain Kendaraan",
+     "teks": "Mobil tetap terinspirasi kendaraan nyata tetapi memakai merek fiktif dengan desain dan komponen yang dimodifikasi"
+    }
+   ],
+   "glosarium": [
+    [
+     "open world",
+     "Jenis permainan yang membebaskan pemain menjelajahi seluruh dunia virtual tanpa batasan"
+    ],
+    [
+     "publisher",
+     "Perusahaan yang membiayai, memasarkan, dan mendistribusikan permainan video ke pasar"
+    ],
+    [
+     "grille",
+     "Bagian penutup rongga udara di depan bodi mobil yang berfungsi mendinginkan mesin"
+    ]
+   ],
+   "asing_tersisa": [
+    "menekan",
+    "biaya",
+    "untuk",
+    "ratusan",
+    "kendaraan",
+    "game",
+    "tanpa",
+    "lisensi"
+   ],
+   "judul_asli": "Kenapa Mobil GTA 6 Tidak Pakai Lisensi Asli? Ini Jawabannya"
+  },
+  "gambar": [
+   "01_cover.png"
+  ]
+ },
+ {
   "berkas_html": "20261130-cara-kembali-ke-rumah-jason-pada-chapter-2-di-gta-6.html",
   "situs": "Duniaku",
   "tanggal": "30/11/2026",
@@ -1532,54 +1588,6 @@
     "memicu"
    ],
    "judul_asli": "GTA 6 FOMO has given Red Dead Redemption 2 its highest Steam concurrent player count ever"
-  },
-  "gambar": [
-   "01_cover.jpg"
-  ]
- },
- {
-  "berkas_html": "20261130-pembaruan-pertama-subnautica-2-hadirkan-sutelan-me.html",
-  "situs": "PC Gamer",
-  "tanggal": "30/11/2026",
-  "artikel": {
-   "judul": "Pembaruan Pertama Subnautica 2 Hadirkan Sutelan Mekanik dan Wilayah Baru",
-   "label": "PEMBARUAN",
-   "poin": [
-    "Pembaruan besar pertama Subnautica 2 akan rilis pada pekan depan",
-    "Pembaruan ini membawa sutelan mekanik raksasa dan wilayah baru",
-    "Wilayah baru tersebut menjadi tempat tinggal makhluk paling mengerikan"
-   ],
-   "bagian": [
-    {
-     "judul": "Jadwal Rilis Pembaruan",
-     "teks": "Pembaruan besar pertama untuk permainan bertahan hidup Subnautica 2 akan hadir pada pekan depan"
-    },
-    {
-     "judul": "Konten Baru",
-     "teks": "Pembaruan ini menghadirkan sebuah sutelan mekanik berukuran besar serta wilayah baru yang berbahaya"
-    },
-    {
-     "judul": "Makhluk Menyeramkan",
-     "teks": "Wilayah baru yang ditambahkan merupakan rumah bagi makhluk paling menakutkan dalam permainan bertahan hidup ini"
-    }
-   ],
-   "glosarium": [
-    [
-     "sutelan mekanik",
-     "Pakaian atau kendaraan berbentuk robot yang dapat dikendalikan oleh pemain untuk perlindungan dan eksplorasi"
-    ]
-   ],
-   "asing_tersisa": [
-    "pertama",
-    "akan",
-    "rilis",
-    "pada",
-    "pekan",
-    "membawa",
-    "raksasa",
-    "wilayah"
-   ],
-   "judul_asli": "Subnautica 2's first major update surfaces next week, bringing a hulking mech suit and a new region that's home to the survival sim's scariest creature"
   },
   "gambar": [
    "01_cover.jpg"
