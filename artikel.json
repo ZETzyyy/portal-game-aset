@@ -1,5 +1,57 @@
 [
  {
+  "berkas_html": "20261130-bos-rgg-studio-sebut-kendali-aneh-stranger-than-heaven-masuk.html",
+  "situs": "Eurogamer",
+  "tanggal": "30/11/2026",
+  "artikel": {
+   "judul": "Bos RGG Studio Sebut Kendali Aneh Stranger Than Heaven Masuk Akal",
+   "label": "RILIS",
+   "poin": [
+    "Kendali perkelahian Stranger Than Heaven dinilai tidak biasa oleh kritikus",
+    "Anggota tubuh karakter dipetakan ke tombol bahu pengontrol permainan",
+    "Pengembang ingin menantang norma konvensional dalam rancangan permainan"
+   ],
+   "bagian": [
+    {
+     "judul": "Sistem Kendali Pertarungan Unik",
+     "teks": "Stranger Than Heaven menampilkan susunan kendali perkelahian yang tidak lazim karena setiap anggota tubuh dipetakan langsung ke tombol bahu pengontrol permainan"
+    },
+    {
+     "judul": "Alasan Pemilihan Tata Letak",
+     "teks": "Direktur eksekutif Masayoshi Yokoyama menjelaskan bahwa bagi orang yang belum pernah menyentuh pengontrol permainan, menekan tombol kiri untuk menggerakkan sisi kiri karakter adalah hal yang masuk akal"
+    },
+    {
+     "judul": "Tanggapan Pemain dan Kritikus",
+     "teks": "Pendekatan baru ini menuai berbagai tanggapan dari pengulas yang menyebutnya sulit dipahami pada awalnya, tetapi pengembang menilai penantangan norma adalah hal penting bagi perancang"
+    }
+   ],
+   "glosarium": [
+    [
+     "brawler",
+     "Jenis permainan laga yang berfokus pada pertarungan jarak dekat melawan banyak musuh"
+    ],
+    [
+     "Game",
+     "Istilah sehari-hari untuk gim, dipakai di nama judul."
+    ]
+   ],
+   "asing_tersisa": [
+    "perkelahian",
+    "dinilai",
+    "oleh",
+    "kritikus",
+    "karakter",
+    "dipetakan",
+    "tombol",
+    "bahu"
+   ],
+   "judul_asli": "Stranger Than Heaven boss says the game's controversial fighting controls are \"common sense\", despite how unusual they are"
+  },
+  "gambar": [
+   "01_cover.png"
+  ]
+ },
+ {
   "berkas_html": "20261130-pemain-xbox-selesaikan-seluruh-prestasi-gta-6-dalam-sembilan.html",
   "situs": "Eurogamer",
   "tanggal": "30/11/2026",
@@ -1551,54 +1603,6 @@
   },
   "gambar": [
    "01_cover.png"
-  ]
- },
- {
-  "berkas_html": "20261130-insinyur-buat-gim-grand-theft-auto-berlatar-kota-boston.html",
-  "situs": "Dexerto",
-  "tanggal": "30/11/2026",
-  "artikel": {
-   "judul": "Insinyur Buat Gim Grand Theft Auto Berlatar Kota Boston",
-   "label": "RILIS",
-   "poin": [
-    "Pengembang membuat gim buatan sendiri berlatar Boston",
-    "Proyek ini memakai kecerdasan buatan dan data peta",
-    "Pemain dapat mencuri kapal dan mengunjungi kedai kopi"
-   ],
-   "bagian": [
-    {
-     "judul": "Pembuatan Gim Buatan Penggemar",
-     "teks": "Seorang insinyur perangkat lunak menciptakan versi permainan Grand Theft Auto sendiri yang mengambil latar di kota Boston menggunakan data peta dunia nyata"
-    },
-    {
-     "judul": "Pemanfaatan Teknologi Kecerdasan Buatan",
-     "teks": "Pengembang menggunakan agen pengodean kecerdasan buatan serta data geografis publik untuk mereka ulang jalan, taman, jalur air, dan bangunan kota"
-    },
-    {
-     "judul": "Fitur Unik dalam Permainan",
-     "teks": "Permainan ini memuat markah tanah terkenal seperti Fenway Park serta fitur unik termasuk interaksi dengan ikon lokal dan cuaca langsung"
-    }
-   ],
-   "glosarium": [
-    [
-     "kecerdasan buatan",
-     "Simulasi dari kecerdasan manusia yang dimodelkan di dalam mesin agar bisa berpikir seperti manusia"
-    ]
-   ],
-   "asing_tersisa": [
-    "membuat",
-    "berlatar",
-    "memakai",
-    "peta",
-    "dapat",
-    "mencuri",
-    "mengunjungi",
-    "kedai"
-   ],
-   "judul_asli": "Boston man makes his own GTA where you can steal Duck Boats and grab Dunkin’"
-  },
-  "gambar": [
-   "01_cover.jpg"
   ]
  }
 ]
