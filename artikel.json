@@ -56,6 +56,48 @@
   ]
  },
  {
+  "berkas_html": "20261130-promo.html",
+  "situs": "TOKOZET",
+  "tanggal": "30/11/2026",
+  "artikel": {
+   "judul": "Top Up Diamond Tanpa Ribet, Bayar QRIS",
+   "label": "PROMO",
+   "poin": [
+    "Proses otomatis, isi ID langsung masuk",
+    "Bayar QRIS dari bank apa pun",
+    "Harga dicek dulu sebelum bayar"
+   ],
+   "bagian": [
+    {
+     "judul": "Cara top up",
+     "teks": "Buka web, pilih game, isi ID, pilih nominal, bayar QRIS."
+    },
+    {
+     "judul": "Kenapa di sini",
+     "teks": "Tanpa daftar akun, proses otomatis, harga tampil di depan."
+    },
+    {
+     "judul": "Catatan",
+     "teks": "Pastikan ID dan server benar sebelum membayar."
+    }
+   ],
+   "glosarium": [
+    [
+     "QRIS",
+     "Standar pembayaran QR nasional dari Bank Indonesia."
+    ],
+    [
+     "Top Up",
+     "Membeli mata uang dalam game."
+    ]
+   ],
+   "caption": "TOP UP • Semua game populer dalam satu halaman\n\n• Isi ID dan server, pilih nominal\n• Bayar QRIS, tanpa perlu daftar akun\n• Proses otomatis setelah pembayaran masuk\n\nKalau ada kendala, balas post ini.\nToko: https://tokozet.my.id"
+  },
+  "gambar": [
+   "01_cover.png"
+  ]
+ },
+ {
   "berkas_html": "20261130-dua-tim-esports-indonesia-melaju-ke-grand-final-apac-predato.html",
   "situs": "Gadgetren",
   "tanggal": "30/11/2026",
@@ -270,48 +312,6 @@
     "pemutaran"
    ],
    "judul_asli": "GTA 6 becomes first video game soundtrack to top Billboard 200"
-  },
-  "gambar": [
-   "01_cover.png"
-  ]
- },
- {
-  "berkas_html": "20261130-promo.html",
-  "situs": "TOKOZET",
-  "tanggal": "30/11/2026",
-  "artikel": {
-   "judul": "Top Up Diamond Tanpa Ribet, Bayar QRIS",
-   "label": "PROMO",
-   "poin": [
-    "Proses otomatis, isi ID langsung masuk",
-    "Bayar QRIS dari bank apa pun",
-    "Harga dicek dulu sebelum bayar"
-   ],
-   "bagian": [
-    {
-     "judul": "Cara top up",
-     "teks": "Buka web, pilih game, isi ID, pilih nominal, bayar QRIS."
-    },
-    {
-     "judul": "Kenapa di sini",
-     "teks": "Tanpa daftar akun, proses otomatis, harga tampil di depan."
-    },
-    {
-     "judul": "Catatan",
-     "teks": "Pastikan ID dan server benar sebelum membayar."
-    }
-   ],
-   "glosarium": [
-    [
-     "QRIS",
-     "Standar pembayaran QR nasional dari Bank Indonesia."
-    ],
-    [
-     "Top Up",
-     "Membeli mata uang dalam game."
-    ]
-   ],
-   "caption": "TOP UP • Semua game populer dalam satu halaman\n\n• Isi ID dan server, pilih nominal\n• Bayar QRIS, tanpa perlu daftar akun\n• Proses otomatis setelah pembayaran masuk\n\nKalau ada kendala, balas post ini.\nToko: https://tokozet.my.id"
   },
   "gambar": [
    "01_cover.png"
