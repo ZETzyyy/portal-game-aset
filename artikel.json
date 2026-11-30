@@ -1,5 +1,53 @@
 [
  {
+  "berkas_html": "20261130-rekaman-proyek-star-wars-orca-milik-electronic-art.html",
+  "situs": "PC Gamer",
+  "tanggal": "30/11/2026",
+  "artikel": {
+   "judul": "Rekaman Proyek Star Wars Orca Milik Electronic Arts yang Batal",
+   "label": "RUMOR",
+   "poin": [
+    "Rekaman awal proyek Star Wars Orca yang dibatalkan terungkap",
+    "Proyek Orca menggunakan aset dari permainan Star Wars sebelumnya",
+    "Pengembangan dihentikan demi proyek Star Wars lain yang juga batal"
+   ],
+   "bagian": [
+    {
+     "judul": "Rekaman Awal Terungkap",
+     "teks": "Rekaman awal memperlihatkan kondisi permainan Star Wars bersandi Orca dari Electronic Arts yang urung dirilis"
+    },
+    {
+     "judul": "Penggunaan Ulang Aset",
+     "teks": "Proyek tersebut dirancang dengan memanfaatkan kembali aset dari permainan Star Wars terdahulu yang juga dibatalkan"
+    },
+    {
+     "judul": "Nasib Akhir Proyek",
+     "teks": "Pengembangan Orca dihentikan karena pengembang lebih memilih fokus pada proyek Star Wars lain yang pada akhirnya bernasib sama"
+    }
+   ],
+   "glosarium": [
+    [
+     "Game",
+     "Istilah sehari-hari untuk gim, dipakai di nama judul."
+    ]
+   ],
+   "asing_tersisa": [
+    "yang",
+    "awal",
+    "proyek",
+    "dibatalkan",
+    "terungkap",
+    "menggunakan",
+    "aset",
+    "dari"
+   ],
+   "judul_asli": "Leaked footage shows an early look at EA's canceled Star Wars game codenamed Orca, which would have reused assets from the previous Star Wars game EA canceled, but was canned in favor of a different Star Wars game, which was then also canceled"
+  },
+  "gambar": [
+   "01_cover.png"
+  ]
+ },
+ {
   "berkas_html": "20261130-elder-scrolls-6-sentinel-masuk-tahap-produksi-penuh.html",
   "situs": "Insider Gaming",
   "tanggal": "30/11/2026",
