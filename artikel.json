@@ -1,5 +1,57 @@
 [
  {
+  "berkas_html": "20261130-musik-permainan-queen-s-domain-dibuat-oleh-komposer-pemula.html",
+  "situs": "PC Gamer",
+  "tanggal": "30/11/2026",
+  "artikel": {
+   "judul": "Musik Permainan Queen's Domain Dibuat oleh Komposer Pemula",
+   "label": "RILIS",
+   "poin": [
+    "Queen's Domain memiliki tata suara unik",
+    "Komposer baru menggarap musik permainan",
+    "Informasi dibagikan melalui PC Gamer"
+   ],
+   "bagian": [
+    {
+     "judul": "Asal Musik Unik",
+     "teks": "Permainan Queen's Domain menghadirkan tata suara yang khas"
+    },
+    {
+     "judul": "Komposer Baru",
+     "teks": "Musik dalam permainan tersebut dikerjakan oleh seorang pembuat lagu pemula"
+    },
+    {
+     "judul": "Informasi Media",
+     "teks": "Kabar mengenai musik unik ini bersumber dari pemberitaan PC Gamer"
+    }
+   ],
+   "glosarium": [
+    [
+     "PC Gamer",
+     "Media digital yang membahas berita dan ulasan seputar permainan komputer"
+    ],
+    [
+     "Game",
+     "Istilah sehari-hari untuk gim, dipakai di nama judul."
+    ]
+   ],
+   "asing_tersisa": [
+    "oleh",
+    "memiliki",
+    "tata",
+    "suara",
+    "unik",
+    "menggarap",
+    "musik",
+    "permainan"
+   ],
+   "judul_asli": "Queen's Domain's one-of-a-kind soundtrack came from a first-time composer"
+  },
+  "gambar": [
+   "01_cover.png"
+  ]
+ },
+ {
   "berkas_html": "20261130-rekaman-proyek-star-wars-orca-milik-electronic-art.html",
   "situs": "PC Gamer",
   "tanggal": "30/11/2026",
