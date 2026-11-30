@@ -1,5 +1,61 @@
 [
  {
+  "berkas_html": "20261130-dua-tim-esports-indonesia-melaju-ke-grand-final-apac-predato.html",
+  "situs": "Gadgetren",
+  "tanggal": "30/11/2026",
+  "artikel": {
+   "judul": "Dua Tim Esports Indonesia Melaju ke Grand final APAC Predator League 2027",
+   "label": "ESPORTS",
+   "poin": [
+    "Dua tim terbaik mewakili Indonesia ke Vietnam",
+    "tim Secret x BOOM Esport juara cabang VALORANT",
+    "Yang Dae Pal keluar sebagai juara League of Legends"
+   ],
+   "bagian": [
+    {
+     "judul": "Dua Tim Wakili Indonesia",
+     "teks": "tim Secret x BOOM Esport dan Yang Dae Pal resmi terpilih mewakili Indonesia dalam ajang Grand final APAC Predator League 2027 di Vietnam"
+    },
+    {
+     "judul": "Peluang di Tingkat Regional",
+     "teks": "Kedua tim berkesempatan memperebutkan total hadiah uang tunai sebesar Rp7,2 miliar pada kompetisi tingkat regional tersebut"
+    },
+    {
+     "judul": "Kompetisi Asia Pasifik",
+     "teks": "Ajang ini mempertemukan berbagai tim terbaik dari negara di kawasan Asia Pasifik yang telah berlangsung sejak tahun 2018"
+    }
+   ],
+   "glosarium": [
+    [
+     "esports",
+     "Olahraga elektronik yang mempertandingkan permainan video secara kompetitif"
+    ],
+    [
+     "prize pool",
+     "Total hadiah uang yang diperebutkan dalam suatu turnamen atau kompetisi"
+    ],
+    [
+     "Resmi Resmi",
+     "Diterbitkan langsung oleh pengembang atau penerbit game."
+    ]
+   ],
+   "asing_tersisa": [
+    "terbaik",
+    "mewakili",
+    "juara",
+    "keluar",
+    "sebagai",
+    "terpilih",
+    "ajang",
+    "berkesempatan"
+   ],
+   "judul_asli": "Dua Tim Esports Indonesia Melaju ke Grand Final APAC Predator League 2027"
+  },
+  "gambar": [
+   "01_cover.png"
+  ]
+ },
+ {
   "berkas_html": "20261130-cara-masuk-advance-server-mobile-legends-untuk-coba-fitur-ba.html",
   "situs": "Gadgetren",
   "tanggal": "30/11/2026",
@@ -1520,62 +1576,6 @@
     "intelektual"
    ],
    "judul_asli": "John Romero is thrilled by what id Software is currently doing with Doom, but he'd like to see Quake get some love too: 'That's a really good IP. You don't want to throw it away.'"
-  },
-  "gambar": [
-   "01_cover.jpg"
-  ]
- },
- {
-  "berkas_html": "20261130-trik-pengaturan-ps5-atasi-penurunan-grafis-gta-6.html",
-  "situs": "Dexerto",
-  "tanggal": "30/11/2026",
-  "artikel": {
-   "judul": "Trik Pengaturan PS5 Atasi Penurunan Grafis GTA 6",
-   "label": "UPDATE",
-   "poin": [
-    "Pemain menemukan trik pengaturan konsol untuk masalah grafis GTA 6",
-    "Pembaruan pertama dirilis pada tanggal 23 November 2026",
-    "Beberapa pemain melaporkan perubahan pada pencahayaan dan tekstur"
-   ],
-   "bagian": [
-    {
-     "judul": "Masalah Grafis Setelah Pembaruan",
-     "teks": "Pemain GTA 6 di konsol melaporkan adanya penurunan kualitas visual setelah pengembang merilis pembaruan pertama pada 23 November 2026"
-    },
-    {
-     "judul": "Solusi Lewat Trik Pengaturan",
-     "teks": "Sebagian pemain menemukan solusi sementara dengan menutup permainan, mematikan HDR, dan mengubah resolusi konsol ke 1080p"
-    },
-    {
-     "judul": "Tanggapan Beragam dari Komunitas",
-     "teks": "Tidak semua pemain merasakan perubahan yang sama, sementara sebagian lainnya mengonfirmasi adanya perbedaan kualitas visual pada efek hujan dan pencahayaan"
-    }
-   ],
-   "glosarium": [
-    [
-     "patch",
-     "Pembaruan perangkat lunak untuk memperbaiki masalah atau menambah fitur"
-    ],
-    [
-     "HDR",
-     "Teknologi tampilan untuk menghasilkan rentang warna dan kontras yang lebih luas"
-    ],
-    [
-     "patch notes",
-     "Catatan resmi dari pengembang mengenai perbaikan yang ada dalam pembaruan"
-    ]
-   ],
-   "asing_tersisa": [
-    "menemukan",
-    "trik",
-    "pengaturan",
-    "konsol",
-    "untuk",
-    "masalah",
-    "grafis",
-    "pertama"
-   ],
-   "judul_asli": "GTA 6 players say simple PS5 settings trick fixes graphics downgrade after first patch"
   },
   "gambar": [
    "01_cover.jpg"
