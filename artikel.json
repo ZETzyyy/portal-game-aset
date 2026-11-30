@@ -1,5 +1,61 @@
 [
  {
+  "berkas_html": "20261130-cara-masuk-advance-server-mobile-legends-untuk-coba-fitur-ba.html",
+  "situs": "Gadgetren",
+  "tanggal": "30/11/2026",
+  "artikel": {
+   "judul": "Cara Masuk Advance Server Mobile Legends untuk Coba Fitur Baru",
+   "label": "PANDUAN",
+   "poin": [
+    "Advance Server adalah peladen uji coba pembaruan permainan",
+    "Pemain dapat mencoba beragam hero dan fitur baru lebih dahulu",
+    "Pendaftaran dibuka setiap hari Kamis untuk empat puluh ribu pemain"
+   ],
+   "bagian": [
+    {
+     "judul": "Cara Akses Server Uji Coba",
+     "teks": "Pemain dapat masuk ke peladen uji coba pada hari Kamis dengan memenuhi persyaratan dari pihak pengembang"
+    },
+    {
+     "judul": "Manfaat Peladen Uji Coba",
+     "teks": "Pemain bisa menikmati penampilan, jagoan, promosi, dan acara lebih awal sebelum dirilis secara global"
+    },
+    {
+     "judul": "Ketentuan Pindah Server",
+     "teks": "Pemain dapat kembali ke peladen utama kapan saja dengan menekan tombol pindah peladen"
+    }
+   ],
+   "glosarium": [
+    [
+     "MOBA",
+     "Jenis permainan pertarungan dalam jaringan secara banyak orang di arena"
+    ],
+    [
+     "skin",
+     "Kosmetik atau tampilan visual untuk mengubah bentuk jagoan dalam permainan"
+    ],
+    [
+     "Multiplayer Online Battle Arena",
+     "Pertarungan 5 lawan 5 menghancurkan basis musuh."
+    ]
+   ],
+   "asing_tersisa": [
+    "untuk",
+    "adalah",
+    "peladen",
+    "coba",
+    "pembaruan",
+    "permainan",
+    "dapat",
+    "mencoba"
+   ],
+   "judul_asli": "Cara Masuk Advance Server Mobile Legends Untuk Coba Hero dan Fitur Baru"
+  },
+  "gambar": [
+   "01_cover.png"
+  ]
+ },
+ {
   "berkas_html": "20261130-red-dead-redemption-2-pecahkan-rekor-pemain-bersamaan-di-ste.html",
   "situs": "Eurogamer",
   "tanggal": "30/11/2026",
@@ -1520,58 +1576,6 @@
     "pertama"
    ],
    "judul_asli": "GTA 6 players say simple PS5 settings trick fixes graphics downgrade after first patch"
-  },
-  "gambar": [
-   "01_cover.jpg"
-  ]
- },
- {
-  "berkas_html": "20261130-server-runescape-tumbang-akibat-peretasan.html",
-  "situs": "Dexerto",
-  "tanggal": "30/11/2026",
-  "artikel": {
-   "judul": "Server RuneScape Tumbang akibat Peretasan",
-   "label": "UPDATE",
-   "poin": [
-    "Pelanggaran keamanan memaksa server masuk dimatikan sementara",
-    "Jagex menyelidiki potensi kompensasi untuk para pemain",
-    "Data pembayaran dan informasi permainan dipastikan aman"
-   ],
-   "bagian": [
-    {
-     "judul": "Gangguan Layanan",
-     "teks": "RuneScape dan Old School RuneScape mengalami kendala peladen masuk akibat akses tidak sah ke dalam sistem"
-    },
-    {
-     "judul": "Investigasi Sistem",
-     "teks": "Pengembang berhasil menstabilkan sistem internal dan menyelidiki data yang berpotensi diretas"
-    },
-    {
-     "judul": "Tindakan Keamanan",
-     "teks": "Seluruh token autentikasi disetel ulang dan pemain disarankan untuk segera mengubah sandi akun"
-    }
-   ],
-   "glosarium": [
-    [
-     "MMORPG",
-     "Permainan peran daring multipemain masif yang dimainkan banyak orang sekaligus"
-    ],
-    [
-     "authenticator",
-     "Perangkat atau aplikasi keamanan tambahan untuk verifikasi masuk akun"
-    ]
-   ],
-   "asing_tersisa": [
-    "akibat",
-    "keamanan",
-    "memaksa",
-    "masuk",
-    "dimatikan",
-    "sementara",
-    "menyelidiki",
-    "potensi"
-   ],
-   "judul_asli": "RuneScape hack shuts down logins as Jagex weighs player compensation"
   },
   "gambar": [
    "01_cover.jpg"
