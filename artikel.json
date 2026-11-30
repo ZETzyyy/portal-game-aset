@@ -1,5 +1,61 @@
 [
  {
+  "berkas_html": "20261201-gta-6-masuk-daftar-nominasi-suara-pemain-the-game-awards.html",
+  "situs": "Insider Gaming",
+  "tanggal": "01/12/2026",
+  "artikel": {
+   "judul": "GTA 6 Masuk Daftar Nominasi Suara Pemain The Game Awards",
+   "label": "RILIS",
+   "poin": [
+    "GTA 6 berhasil masuk dalam nominasi Suara Pemain di ajang The Game Awards",
+    "Kategori Suara Pemain ditentukan sepenuhnya melalui pemungutan suara penggemar",
+    "GTA 6 memimpin dengan delapan nominasi penghargaan pada tahun 2026"
+   ],
+   "bagian": [
+    {
+     "judul": "Masuk Nominasi",
+     "teks": "Grand Theft Auto 6 berhasil masuk ke dalam gelombang pertama nominasi Suara Pemain di ajang The Game Awards"
+    },
+    {
+     "judul": "Persaingan Ketat",
+     "teks": "Kategori Suara Pemain melibatkan permainan yang sedang berjalan seperti Fortnite dan Warframe dengan pemungutan suara penuh oleh penggemar"
+    },
+    {
+     "judul": "Jadwal Pemungutan Suara",
+     "teks": "Pemungutan suara menyaring 30 permainan menjadi sepuluh besar hingga tenggat waktu pada 1 Desember"
+    }
+   ],
+   "glosarium": [
+    [
+     "battle royale",
+     "Jenis permainan bertahan hidup di mana banyak pemain saling bertarung hingga tersisa satu orang atau kelompok"
+    ],
+    [
+     "gacha",
+     "Mekanisme dalam permainan untuk mendapatkan karakter atau barang secara acak"
+    ],
+    [
+     "skin",
+     "Tampilan kosmetik visual untuk mengubah wujud karakter atau senjata dalam permainan"
+    ]
+   ],
+   "asing_tersisa": [
+    "berhasil",
+    "nominasi",
+    "ajang",
+    "ditentukan",
+    "sepenuhnya",
+    "melalui",
+    "pemungutan",
+    "penggemar"
+   ],
+   "judul_asli": "GTA 6 Highlights Game Awards Players’ Voice Category"
+  },
+  "gambar": [
+   "01_cover.png"
+  ]
+ },
+ {
   "berkas_html": "20261201-musim-kedua-gears-of-war-e-day-hadirkan-pembaruan-penuh-nost.html",
   "situs": "Eurogamer",
   "tanggal": "01/12/2026",
@@ -1560,62 +1616,6 @@
     "menjadi"
    ],
    "judul_asli": "Rockstar 'completely rewrote' GTA 6's vehicle simulation and it's why flying planes is harder than ever before"
-  },
-  "gambar": [
-   "01_cover.png"
-  ]
- },
- {
-  "berkas_html": "20261130-pencuri-kacamata-pintar-rekam-wajah-sendiri-di-tok.html",
-  "situs": "Dexerto",
-  "tanggal": "30/11/2026",
-  "artikel": {
-   "judul": "Pencuri Kacamata Pintar Rekam Wajah Sendiri di Toko",
-   "label": "RILIS",
-   "poin": [
-    "Pencuri di Kanada menukar kacamata pintar asli di toko",
-    "Rekaman video wajah pelaku tersimpan otomatis di perangkat",
-    "Polisi menggunakan rekaman tersebut untuk mengidentifikasi pelaku"
-   ],
-   "bagian": [
-    {
-     "judul": "Kronologi Pencurian",
-     "teks": "Seorang pria masuk ke toko kacamata di Cookstown, Ontario, pada 11 November lalu dan meminta mencoba kacamata pintar. Pelaku menukar kacamata asli dengan barang tiruan yang dibawanya"
-    },
-    {
-     "judul": "Bukti Rekaman Otomatis",
-     "teks": "Pegawai toko menemukan rekaman wajah pelaku di perangkat yang terhubung setelah melihat kacamata tersebut ditukar. Pelaku tanpa sengaja merekam dirinya sendiri saat melihat ke cermin"
-    },
-    {
-     "judul": "Penanganan Kepolisian",
-     "teks": "Pihak Kepolisian South Simcoe menerima rekaman tersebut untuk membantu penyelidikan dan mengidentifikasi tersangka yang melarikan diri"
-    }
-   ],
-   "glosarium": [
-    [
-     "smart glasses",
-     "Kacamata pintar yang dilengkapi teknologi komputer dan kamera"
-    ],
-    [
-     "AI",
-     "Kecerdasan buatan yang ditanamkan pada perangkat teknologi"
-    ],
-    [
-     "Game",
-     "Istilah sehari-hari untuk gim, dipakai di nama judul."
-    ]
-   ],
-   "asing_tersisa": [
-    "menukar",
-    "kacamata",
-    "pintar",
-    "asli",
-    "toko",
-    "video",
-    "wajah",
-    "pelaku"
-   ],
-   "judul_asli": "Ray-Ban Meta theft suspect accidentally films himself in store mirror"
   },
   "gambar": [
    "01_cover.png"
