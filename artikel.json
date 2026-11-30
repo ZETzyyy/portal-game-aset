@@ -1,5 +1,61 @@
 [
  {
+  "berkas_html": "20261201-musim-kedua-gears-of-war-e-day-hadirkan-pembaruan-penuh-nost.html",
+  "situs": "Eurogamer",
+  "tanggal": "01/12/2026",
+  "artikel": {
+   "judul": "Musim Kedua Gears of War E-Day Hadirkan Pembaruan Penuh Nostalgia",
+   "label": "PEMBARUAN",
+   "poin": [
+    "Pembaruan musim kedua merayakan hari jadi seri yang kedua puluh",
+    "Karakter populer dari trilogi Xbox 360 kembali hadir dalam permainan",
+    "Pengembang menambah peta baru, mode, dan kelas kelima Horde Siege"
+   ],
+   "bagian": [
+    {
+     "judul": "Pembaruan Nostalgia Hari Jadi",
+     "teks": "Pengembang The Coalition meluncurkan pembaruan musim kedua untuk merayakan hari jadi seri permainan yang kedua puluh tahun"
+    },
+    {
+     "judul": "Karakter dan Peta Klasik",
+     "teks": "Karakter ikonis seperti Cole Train, Baird, Queen Myrrah, dan General Raam kembali hadir bersama peta lama yang dimuat ulang"
+    },
+    {
+     "judul": "Fitur Baru Pertahanan",
+     "teks": "Mode Horde Siege kedatangan kelas kelima bernama Bulwark yang berfokus pada pertahanan menggunakan perisai pelindung"
+    }
+   ],
+   "glosarium": [
+    [
+     "Musim (Season)",
+     "Periode permainan yang biasanya membawa rank dan skin baru."
+    ],
+    [
+     "Player versus Environment",
+     "Pemain melawan komputer atau monster."
+    ],
+    [
+     "Game",
+     "Istilah sehari-hari untuk gim, dipakai di nama judul."
+    ]
+   ],
+   "asing_tersisa": [
+    "kedua",
+    "merayakan",
+    "seri",
+    "yang",
+    "puluh",
+    "populer",
+    "dari",
+    "trilogi"
+   ],
+   "judul_asli": "Gears of War: E-Day's second season goes big on nostalgia as the series turns 20, with fan-favourite characters, old maps, and more"
+  },
+  "gambar": [
+   "01_cover.png"
+  ]
+ },
+ {
   "berkas_html": "20261201-situs-bioware-ditutup-penggemar-arsipkan-18-tahun-sejarah.html",
   "situs": "Rock Paper Shotgun",
   "tanggal": "01/12/2026",
@@ -1560,54 +1616,6 @@
     "pelaku"
    ],
    "judul_asli": "Ray-Ban Meta theft suspect accidentally films himself in store mirror"
-  },
-  "gambar": [
-   "01_cover.png"
-  ]
- },
- {
-  "berkas_html": "20261130-proses-pembuatan-grand-theft-auto-6-terkendala-ber.html",
-  "situs": "PC Gamer",
-  "tanggal": "30/11/2026",
-  "artikel": {
-   "judul": "Proses Pembuatan Grand Theft Auto 6 Terkendala Berbagai Cara Karakter",
-   "label": "RUMOR",
-   "poin": [
-    "Pengembangan game ini memerlukan waktu yang sangat lama",
-    "Jason dan Lucia memiliki banyak cara untuk membawa barang",
-    "Proses pembuatan interaksi karakter menjadi hal yang sulit"
-   ],
-   "bagian": [
-    {
-     "judul": "Kendala Pengembangan Game",
-     "teks": "Proses pembuatan permainan ini memakan waktu yang sangat lama karena berbagai faktor teknis"
-    },
-    {
-     "judul": "Detail Karakter",
-     "teks": "Kesulitan utama berasal dari cara Jason dan Lucia memegang berbagai macam barang"
-    },
-    {
-     "judul": "Tantangan Teknis",
-     "teks": "Tim pengembang harus menghadapi berbagai kerumitan dalam merancang sistem tersebut"
-    }
-   ],
-   "glosarium": [
-    [
-     "Game",
-     "Istilah sehari-hari untuk gim, dipakai di nama judul."
-    ]
-   ],
-   "asing_tersisa": [
-    "memerlukan",
-    "yang",
-    "sangat",
-    "memiliki",
-    "banyak",
-    "cara",
-    "untuk",
-    "membawa"
-   ],
-   "judul_asli": "Grand Theft Auto 6 took so long to make partly because of all the different ways Jason and Lucia can hold stuff: 'It was a massive pain'"
   },
   "gambar": [
    "01_cover.png"
