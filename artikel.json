@@ -1,5 +1,57 @@
 [
  {
+  "berkas_html": "20261130-perjalanan-wow-forever-tingkat-1-sampai-60.html",
+  "situs": "PC Gamer",
+  "tanggal": "30/11/2026",
+  "artikel": {
+   "judul": "Perjalanan WoW Forever Tingkat 1 sampai 60",
+   "label": "RILIS",
+   "poin": [
+    "Perjalanan tingkat 1 sampai 60 terasa luar biasa",
+    "Pengaturan barang akhir permainan harus diperbaiki",
+    "Pemain dapat menjelajahan dunia permainan"
+   ],
+   "bagian": [
+    {
+     "judul": "Perjalanan Tingkat Awal",
+     "teks": "Perjalanan dari tingkat 1 hingga 60 memberikan pengalaman yang sangat indah dan menarik bagi pemain"
+    },
+    {
+     "judul": "Tantangan Akhir Permainan",
+     "teks": "Permainan ini perlu memperbaiki pengaturan barang pada tahap akhir agar menjadi utuh sepenuhnya"
+    },
+    {
+     "judul": "Informasi untuk Pemain",
+     "teks": "Pemain dapat terus menjelajah dan mengikuti berbagai kegiatan di dalam dunia permainan"
+    }
+   ],
+   "glosarium": [
+    [
+     "WoW",
+     "Singkatan dari World of Warcraft, sebuah permainan peran dalam jaringan"
+    ],
+    [
+     "Game",
+     "Istilah sehari-hari untuk gim, dipakai di nama judul."
+    ]
+   ],
+   "asing_tersisa": [
+    "sampai",
+    "tingkat",
+    "terasa",
+    "luar",
+    "biasa",
+    "akhir",
+    "permainan",
+    "harus"
+   ],
+   "judul_asli": "WoW: Forever's 1-60 journey is wonderful, but it'll need to get its endgame itemisation right to be completely whole"
+  },
+  "gambar": [
+   "01_cover.png"
+  ]
+ },
+ {
   "berkas_html": "20261130-pengembang-runescape-jagex-konfirmasi-kebocoran-data.html",
   "situs": "Eurogamer",
   "tanggal": "30/11/2026",
