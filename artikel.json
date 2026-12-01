@@ -56,6 +56,48 @@
   ]
  },
  {
+  "berkas_html": "20261201-promo.html",
+  "situs": "TOKOZET",
+  "tanggal": "01/12/2026",
+  "artikel": {
+   "judul": "Cek Harga Dulu, Baru Top Up",
+   "label": "PROMO",
+   "poin": [
+    "Harga tampil jelas sebelum bayar",
+    "Tidak ada biaya tersembunyi",
+    "Bisa bandingkan nominal sendiri"
+   ],
+   "bagian": [
+    {
+     "judul": "Cara top up",
+     "teks": "Buka web, pilih game, isi ID, pilih nominal, bayar QRIS."
+    },
+    {
+     "judul": "Kenapa di sini",
+     "teks": "Tanpa daftar akun, proses otomatis, harga tampil di depan."
+    },
+    {
+     "judul": "Catatan",
+     "teks": "Pastikan ID dan server benar sebelum membayar."
+    }
+   ],
+   "glosarium": [
+    [
+     "QRIS",
+     "Standar pembayaran QR nasional dari Bank Indonesia."
+    ],
+    [
+     "Top Up",
+     "Membeli mata uang dalam game."
+    ]
+   ],
+   "caption": "PANDUAN • Cara top up aman\n\n• Buka web, pilih game\n• Masukkan ID dan server\n• Pilih nominal, cek harga, bayar QRIS\n\nSalah ID = saldo masuk ke akun orang lain. Cek dua kali.\nToko: https://tokozet.my.id"
+  },
+  "gambar": [
+   "01_cover.png"
+  ]
+ },
+ {
   "berkas_html": "20261201-akses-awal-dawn-of-war-4-cetak-rekor-peluncuran-terbesar-di-.html",
   "situs": "Eurogamer",
   "tanggal": "01/12/2026",
@@ -189,21 +231,6 @@
   "artikel": {
    "judul": "Situs BioWare Ditutup, Penggemar Arsipkan 18 Tahun Sejarah",
    "label": "BISNIS",
-   "poin": [],
-   "bagian": [],
-   "glosarium": []
-  },
-  "gambar": [
-   "01_cover.png"
-  ]
- },
- {
-  "berkas_html": "20261201-promo.html",
-  "situs": "TOKOZET",
-  "tanggal": "",
-  "artikel": {
-   "judul": "Cek Harga Dulu, Baru Top Up",
-   "label": "PROMO",
    "poin": [],
    "bagian": [],
    "glosarium": []
