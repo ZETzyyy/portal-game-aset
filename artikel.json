@@ -1,5 +1,61 @@
 [
  {
+  "berkas_html": "20261201-cara-mendengarkan-radio-sambil-jalan-kaki-di-gta-6.html",
+  "situs": "Duniaku",
+  "tanggal": "01/12/2026",
+  "artikel": {
+   "judul": "Cara Mendengarkan Radio Sambil Jalan Kaki di GTA 6",
+   "label": "PANDUAN",
+   "poin": [
+    "Pemain bisa mendengarkan radio saat berjalan kaki dengan earbuds",
+    "Beli earbuds di toko elektronik menggunakan peta dalam permainan",
+    "Earbuds dapat diaktifkan kembali melalui loadout atau lemari pakaian"
+   ],
+   "bagian": [
+    {
+     "judul": "Cara Mendengarkan Radio Sambil Berjalan",
+     "teks": "Pemain dapat mendengarkan radio di luar kendaraan pada permainan GTA 6 dengan membeli dan menggunakan perangkat earbuds"
+    },
+    {
+     "judul": "Lokasi Pembelian dan Cara Penggunaan",
+     "teks": "Kunjungi toko elektronik yang ditandai simbol headphone di peta, seperti Zekes Gadget atau Game Horde, lalu pasang perangkat tersebut"
+    },
+    {
+     "judul": "Mengatasi Masalah Perangkat Mati",
+     "teks": "Jika mati, aktifkan earbuds melalui loadout pada bagian penutup kepala atau pasang kembali melalui aksesori lemari pakaian karakter"
+    }
+   ],
+   "glosarium": [
+    [
+     "loadout",
+     "Daftar perlengkapan atau senjata yang dibawa oleh karakter"
+    ],
+    [
+     "wardrobe",
+     "Tempat penyimpanan pakaian dan aksesori milik karakter"
+    ],
+    [
+     "Gim",
+     "Permainan elektronik; padanan baku dari game."
+    ]
+   ],
+   "asing_tersisa": [
+    "bisa",
+    "mendengarkan",
+    "saat",
+    "berjalan",
+    "dengan",
+    "earbuds",
+    "toko",
+    "elektronik"
+   ],
+   "judul_asli": "Gimana Cara Mendengarkan Radio GTA 6 Saat Jalan Kaki? Ini Penjelasannya"
+  },
+  "gambar": [
+   "01_cover.png"
+  ]
+ },
+ {
   "berkas_html": "20261201-10-mobil-tercepat-di-gta-6-dan-lokasi-mendapatkannya.html",
   "situs": "Duniaku",
   "tanggal": "01/12/2026",
@@ -1558,62 +1614,6 @@
     "harus"
    ],
    "judul_asli": "WoW: Forever's 1-60 journey is wonderful, but it'll need to get its endgame itemisation right to be completely whole"
-  },
-  "gambar": [
-   "01_cover.png"
-  ]
- },
- {
-  "berkas_html": "20261130-pengembang-runescape-jagex-konfirmasi-kebocoran-data.html",
-  "situs": "Eurogamer",
-  "tanggal": "30/11/2026",
-  "artikel": {
-   "judul": "Pengembang RuneScape Jagex Konfirmasi Kebocoran Data",
-   "label": "BISNIS",
-   "poin": [
-    "Alamat surel pemain terekspos akibat akses tanpa izin pada sistem",
-    "Kata sandi terenkripsi dan informasi pengesah identitas turut berisiko",
-    "Jagex menyarankan pemain untuk segera mengganti kata sandi akun"
-   ],
-   "bagian": [
-    {
-     "judul": "Kebocoran Data Pemain",
-     "teks": "Jagex mengonfirmasi peretasan yang mengekspos alamat surel, informasi pengesah identitas, dan kata sandi terenkripsi"
-    },
-    {
-     "judul": "Tindakan Pengamanan",
-     "teks": "Peladen masuk sempat dimatikan sebagai pencegahan dan seluruh token pengesah identitas telah disetel ulang oleh Jagex"
-    },
-    {
-     "judul": "Langkah untuk Pemain",
-     "teks": "Pemain diminta segera mengganti kata sandi gim serta akun lain yang menggunakan surel serupa demi keamanan"
-    }
-   ],
-   "glosarium": [
-    [
-     "peladen",
-     "Sistem komputer yang menyediakan data atau layanan untuk komputer lain dalam jaringan"
-    ],
-    [
-     "Bocoran",
-     "Informasi yang belum dirilis resmi."
-    ],
-    [
-     "Game",
-     "Istilah sehari-hari untuk gim, dipakai di nama judul."
-    ]
-   ],
-   "asing_tersisa": [
-    "surel",
-    "pemain",
-    "terekspos",
-    "akibat",
-    "akses",
-    "tanpa",
-    "izin",
-    "pada"
-   ],
-   "judul_asli": "RuneScape developer Jagex confirms data breach, urges players to change their passwords ASAP"
   },
   "gambar": [
    "01_cover.png"
