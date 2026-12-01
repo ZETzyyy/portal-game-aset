@@ -56,6 +56,48 @@
   ]
  },
  {
+  "berkas_html": "20261201-promo.html",
+  "situs": "TOKOZET",
+  "tanggal": "01/12/2026",
+  "artikel": {
+   "judul": "Cek Harga Dulu, Baru Top Up",
+   "label": "PROMO",
+   "poin": [
+    "Harga tampil jelas sebelum bayar",
+    "Tidak ada biaya tersembunyi",
+    "Bisa bandingkan nominal sendiri"
+   ],
+   "bagian": [
+    {
+     "judul": "Cara top up",
+     "teks": "Buka web, pilih game, isi ID, pilih nominal, bayar QRIS."
+    },
+    {
+     "judul": "Kenapa di sini",
+     "teks": "Tanpa daftar akun, proses otomatis, harga tampil di depan."
+    },
+    {
+     "judul": "Catatan",
+     "teks": "Pastikan ID dan server benar sebelum membayar."
+    }
+   ],
+   "glosarium": [
+    [
+     "QRIS",
+     "Standar pembayaran QR nasional dari Bank Indonesia."
+    ],
+    [
+     "Top Up",
+     "Membeli mata uang dalam game."
+    ]
+   ],
+   "caption": "PANDUAN • Cara top up aman\n\n• Buka web, pilih game\n• Masukkan ID dan server\n• Pilih nominal, cek harga, bayar QRIS\n\nSalah ID = saldo masuk ke akun orang lain. Cek dua kali.\nToko: https://tokozet.my.id"
+  },
+  "gambar": [
+   "01_cover.png"
+  ]
+ },
+ {
   "berkas_html": "20261201-gta-6-masuk-daftar-nominasi-suara-pemain-the-game-awards.html",
   "situs": "Insider Gaming",
   "tanggal": "01/12/2026",
@@ -1560,62 +1602,6 @@
     "dari"
    ],
    "judul_asli": "Leaked footage shows an early look at EA's canceled Star Wars game codenamed Orca, which would have reused assets from the previous Star Wars game EA canceled, but was canned in favor of a different Star Wars game, which was then also canceled"
-  },
-  "gambar": [
-   "01_cover.png"
-  ]
- },
- {
-  "berkas_html": "20261130-elder-scrolls-6-sentinel-masuk-tahap-produksi-penuh.html",
-  "situs": "Insider Gaming",
-  "tanggal": "30/11/2026",
-  "artikel": {
-   "judul": "Elder Scrolls 6 Sentinel Masuk Tahap Produksi Penuh",
-   "label": "PEMBARUAN",
-   "poin": [
-    "Sebagian besar studio Bethesda mengerjakan Elder Scrolls 6: Sentinel",
-    "Latar permainan mengambil tempat di Hammerfell setelah peristiwa Skyrim",
-    "Belum ada informasi jadwal peluncuran pasti untuk permainan ini"
-   ],
-   "bagian": [
-    {
-     "judul": "Produksi Penuh",
-     "teks": "Todd Howard menyatakan bahwa sebagian besar Bethesda Game Studios kini berfokus penuh mengerjakan Elder Scrolls 6: Sentinel dan kemajuannya berjalan dengan sangat cepat"
-    },
-    {
-     "judul": "Latar Lokasi",
-     "teks": "Studio mengonfirmasi bahwa permainan ini berlatar di Hammerfell mengikuti kejadian dalam Skyrim, setelah sebelumnya diumumkan sebagai bagian perayaan ulang tahun"
-    },
-    {
-     "judul": "Waktu Tunggu",
-     "teks": "Pemain masih harus bersiap menghadapi penantian panjang karena pengembang belum memberikan kepastian mengenai jadwal peluncuran sejak pengumuman pertama"
-    }
-   ],
-   "glosarium": [
-    [
-     "trailer",
-     "Cuplikan singkat yang menampilkan gambaran awal dari suatu produk atau karya"
-    ],
-    [
-     "Musim (Season)",
-     "Periode permainan yang biasanya membawa rank dan skin baru."
-    ],
-    [
-     "Game",
-     "Istilah sehari-hari untuk gim, dipakai di nama judul."
-    ]
-   ],
-   "asing_tersisa": [
-    "studio",
-    "mengerjakan",
-    "permainan",
-    "mengambil",
-    "tempat",
-    "setelah",
-    "peristiwa",
-    "informasi"
-   ],
-   "judul_asli": "Todd Howard: Elder Scrolls 6 Sentinel Is in Full Production"
   },
   "gambar": [
    "01_cover.png"
