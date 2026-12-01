@@ -1,5 +1,57 @@
 [
  {
+  "berkas_html": "20261201-kode-qr-pada-sebagian-pencetak-xerox-mengarah-ke-situs-dewas.html",
+  "situs": "PC Gamer",
+  "tanggal": "01/12/2026",
+  "artikel": {
+   "judul": "Kode QR pada Sebagian Pencetak Xerox Mengarah ke Situs Dewasa",
+   "label": "BISNIS",
+   "poin": [
+    "Kode QR pada perangkat pencetak Xerox mengarah ke situs dewasa",
+    "Perusahaan Xerox mengambil tindakan untuk segera mengganti unit tersebut",
+    "Masalah ini melibatkan perangkat pencetak dari merek terkait"
+   ],
+   "bagian": [
+    {
+     "judul": "Masalah Kode QR",
+     "teks": "Sejumlah pencetak buatan Xerox kedapatan memiliki kode QR yang mengarahkan pengguna ke sebuah situs dewasa"
+    },
+    {
+     "judul": "Tindakan Perusahaan",
+     "teks": "Menanggapi temuan tersebut, pihak Xerox bergerak cepat dengan mengganti unit-unit pencetak yang bermasalah"
+    },
+    {
+     "judul": "Dampak Kejadian",
+     "teks": "Pengguna diimbau untuk berhati-hati terhadap kode QR yang tertera pada perangkat pencetak terdampak"
+    }
+   ],
+   "glosarium": [
+    [
+     "Kode QR",
+     "Jenis kode batang matriks yang dapat dibaca oleh mesin untuk mengakses informasi tertentu"
+    ],
+    [
+     "Game",
+     "Istilah sehari-hari untuk gim, dipakai di nama judul."
+    ]
+   ],
+   "asing_tersisa": [
+    "pada",
+    "perangkat",
+    "pencetak",
+    "mengarah",
+    "situs",
+    "dewasa",
+    "mengambil",
+    "tindakan"
+   ],
+   "judul_asli": "QR codes on some Xerox printers redirect to a porn site, Xerox understandably switching them out"
+  },
+  "gambar": [
+   "01_cover.png"
+  ]
+ },
+ {
   "berkas_html": "20261201-lokasi-kereta-golf-emas-glamour-candy-dalam-gta-6.html",
   "situs": "Insider Gaming",
   "tanggal": "01/12/2026",
@@ -613,21 +665,6 @@
   "artikel": {
    "judul": "PUBG MOBILE FLASH Rayakan Peluncuran di Jakarta",
    "label": "RILIS",
-   "poin": [],
-   "bagian": [],
-   "glosarium": []
-  },
-  "gambar": [
-   "01_cover.png"
-  ]
- },
- {
-  "berkas_html": "20261130-proses-pembuatan-grand-theft-auto-6-terkendala-ber.html",
-  "situs": "PC Gamer",
-  "tanggal": "",
-  "artikel": {
-   "judul": "Proses Pembuatan Grand Theft Auto 6 Terkendala Berbagai Cara Karakter",
-   "label": "RUMOR",
    "poin": [],
    "bagian": [],
    "glosarium": []
