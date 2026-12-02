@@ -58,6 +58,50 @@
   ]
  },
  {
+  "berkas_html": "20261202-promo.html",
+  "situs": "TOKOZET",
+  "tanggal": "02/12/2026",
+  "artikel": {
+   "judul": "Promo Mingguan: Nominal Besar Lebih Hemat",
+   "label": "PROMO",
+   "poin": [
+    "Nominal besar untungnya lebih terasa",
+    "Cocok untuk pemain rutin",
+    "Stok diproses otomatis"
+   ],
+   "bagian": [
+    {
+     "judul": "Cara top up",
+     "teks": "Buka web, pilih game, isi ID, pilih nominal, bayar QRIS."
+    },
+    {
+     "judul": "Kenapa di sini",
+     "teks": "Tanpa daftar akun, proses otomatis, harga tampil di depan."
+    },
+    {
+     "judul": "Catatan",
+     "teks": "Pastikan ID dan server benar sebelum membayar."
+    }
+   ],
+   "glosarium": [
+    [
+     "QRIS",
+     "Standar pembayaran QR nasional dari Bank Indonesia."
+    ],
+    [
+     "Top Up",
+     "Membeli mata uang dalam game."
+    ]
+   ],
+   "caption": "PROMO • Hemat untuk pemain rutin\n\n• Beli nominal besar, harga per diamond lebih murah\n• Cocok untuk yang sering beli pass\n• Proses otomatis 24 jam\n\nToko: https://tokozet.my.id"
+  },
+  "gambar": [
+   "20261202-promo-01_cover.png",
+   "20261202-promo-02_isi.png",
+   "20261202-promo-03_ajakan.png"
+  ]
+ },
+ {
   "berkas_html": "20261202-profil-jason-duval-gta-6-mantan-tentara-yang-jadi-kriminal.html",
   "situs": "Duniaku",
   "tanggal": "02/12/2026",
