@@ -53,6 +53,49 @@
   ]
  },
  {
+  "berkas_html": "20261203-promo.html",
+  "situs": "TOKOZET",
+  "tanggal": "03/12/2026",
+  "artikel": {
+   "judul": "Top Up Diamond Tanpa Ribet, Bayar QRIS",
+   "label": "PROMO",
+   "poin": [
+    "Proses otomatis, isi ID langsung masuk",
+    "Bayar QRIS dari bank apa pun",
+    "Harga dicek dulu sebelum bayar"
+   ],
+   "bagian": [
+    {
+     "judul": "Cara top up",
+     "teks": "Buka web, pilih game, isi ID, pilih nominal, bayar QRIS."
+    },
+    {
+     "judul": "Kenapa di sini",
+     "teks": "Tanpa daftar akun, proses otomatis, harga tampil di depan."
+    },
+    {
+     "judul": "Catatan",
+     "teks": "Pastikan ID dan server benar sebelum membayar."
+    }
+   ],
+   "glosarium": [
+    [
+     "QRIS",
+     "Standar pembayaran QR nasional dari Bank Indonesia."
+    ],
+    [
+     "Top Up",
+     "Membeli mata uang dalam game."
+    ]
+   ],
+   "caption": "TOP UP • Semua game populer dalam satu halaman\n\n• Isi ID dan server, pilih nominal\n• Bayar QRIS, tanpa perlu daftar akun\n• Proses otomatis setelah pembayaran masuk\n\nKalau ada kendala, balas post ini.\nToko: https://tokozet.my.id"
+  },
+  "gambar": [
+   "20261203-promo-01_berita.jpg",
+   "20261203-promo-02_promosi.jpg"
+  ]
+ },
+ {
   "berkas_html": "20261203-cara-mendapatkan-benefactor-dubsta-di-gta-6.html",
   "situs": "PC Gamer",
   "tanggal": "03/12/2026",
