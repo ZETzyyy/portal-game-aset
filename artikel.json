@@ -57,6 +57,49 @@
   ]
  },
  {
+  "berkas_html": "20261204-promo.html",
+  "situs": "TOKOZET",
+  "tanggal": "04/12/2026",
+  "artikel": {
+   "judul": "Cek Harga Dulu, Baru Top Up",
+   "label": "PROMO",
+   "poin": [
+    "Harga tampil jelas sebelum bayar",
+    "Tidak ada biaya tersembunyi",
+    "Bisa bandingkan nominal sendiri"
+   ],
+   "bagian": [
+    {
+     "judul": "Cara top up",
+     "teks": "Buka web, pilih game, isi ID, pilih nominal, bayar QRIS."
+    },
+    {
+     "judul": "Kenapa di sini",
+     "teks": "Tanpa daftar akun, proses otomatis, harga tampil di depan."
+    },
+    {
+     "judul": "Catatan",
+     "teks": "Pastikan ID dan server benar sebelum membayar."
+    }
+   ],
+   "glosarium": [
+    [
+     "QRIS",
+     "Standar pembayaran QR nasional dari Bank Indonesia."
+    ],
+    [
+     "Top Up",
+     "Membeli mata uang dalam game."
+    ]
+   ],
+   "caption": "PANDUAN • Cara top up aman\n\n• Buka web, pilih game\n• Masukkan ID dan server\n• Pilih nominal, cek harga, bayar QRIS\n\nSalah ID = saldo masuk ke akun orang lain. Cek dua kali.\nToko: https://tokozet.my.id"
+  },
+  "gambar": [
+   "20261204-promo-01_berita.jpg",
+   "20261204-promo-02_promosi.jpg"
+  ]
+ },
+ {
   "berkas_html": "20261204-cara-mendapatkan-gallivanter-baller-st-d-di-gta-6.html",
   "situs": "PC Gamer",
   "tanggal": "04/12/2026",
